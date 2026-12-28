@@ -9,6 +9,7 @@ class Solution {
     // Choose the house with more money among first two
     dp[1] = Math.max(nums[0], nums[1]);
 
+
     // Check every remaining house
     for (int i = 2; i < nums.length; i++) {
 
