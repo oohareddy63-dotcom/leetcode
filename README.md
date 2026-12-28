@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0169-majority-element) |
+| [0174-dungeon-game](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0213-house-robber-ii) |
 ## Hash Table
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0054-spiral-matrix) |
+| [0174-dungeon-game](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0174-dungeon-game) |
 ## Algorithm X
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0174-dungeon-game](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0213-house-robber-ii) |
 | [0337-house-robber-iii](https://github.com/oohareddy63-dotcom/leetcode/tree/master/0337-house-robber-iii) |
